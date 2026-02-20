@@ -1,0 +1,87 @@
+body {
+  background-color: #ffb6c1;
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  padding: 50px;
+}
+
+.calendar {
+  background-color: white;
+  border-radius: 20px;
+  padding: 30px;
+  width: 350px;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.header h2 {
+  color: #e75480;
+}
+
+.arrow {
+  background-color: #ffb6c1;
+  border: none;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.arrow:hover {
+  background-color: #e75480;
+  color: white;
+}
+
+.weekdays {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  text-align: center;
+  color: #e75480;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.days {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 5px;
+  text-align: center;
+}
+
+.day {
+  background-color: #ffe4e8;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  line-height: 40px;
+  cursor: pointer;
+  margin: auto;
+}
+
+.day:hover {
+  background-color: #e75480;
+  color: white;
+}
+
+.today {
+  background-color: #e75480;
+  color: white;
+  font-weight: bold;
+}
+
+.selected {
+  background-color: #ff69b4;
+  color: white;
+}
+
+.empty {
+  width: 40px;
+  height: 40px;
+}

@@ -1,0 +1,29 @@
+<title>My Calendar</title>
+  <link rel="stylesheet" href="calendar.css">
+</head>
+<body>
+
+  <div class="calendar">
+    <div class="header">
+      <button class="arrow" onclick="changeMonth(-1)">&#8592;</button>
+      <h2 id="monthYear"></h2>
+      <button class="arrow" onclick="changeMonth(1)">&#8594;</button>
+    </div>
+
+    <div class="weekdays">
+      <div>Sun</div>
+      <div>Mon</div>
+      <div>Tue</div>
+      <div>Wed</div>
+      <div>Thu</div>
+      <div>Fri</div>
+      <div>Sat</div>
+    </div>
+
+    <div class="days" id="daysContainer"></div>
+  </div>
+
+  <script src="calendar.js"></script>
+
+</body>
+</html>
